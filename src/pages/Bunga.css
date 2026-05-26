@@ -1,0 +1,60 @@
+.bunga-page {
+  padding: 30px;
+}
+
+.judul {
+  font-size: 45px;
+  color: #5c0b72;
+  margin-bottom: 30px;
+}
+
+.card-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 280px;
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.card h2 {
+  color: #5c0b72;
+  margin-top: 15px;
+}
+
+.card p {
+  color: #555;
+}
+
+.card h3 {
+  color: #ff1493;
+  margin-top: 10px;
+}
+
+.card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #ff1493;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.card button:hover {
+  opacity: 0.9;
+}

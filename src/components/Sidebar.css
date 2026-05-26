@@ -1,0 +1,20 @@
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #4b0055, #7b1e7a);
+  padding: 20px;
+}
+
+.menu-item {
+  color: white;
+  font-size: 22px;
+  padding: 18px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  background: rgba(255,255,255,0.2);
+}
